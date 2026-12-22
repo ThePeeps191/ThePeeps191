@@ -23,7 +23,7 @@
 
 Hi! I am a software developer and Grade 11 Full IB student at Sir Winston Churchill High School. I have been coding for over half of my life (8+ years!!) and have strong experience with Python, C++, and HTML/CSS/Javascript in a plethora of applications including full stack development, machine learning + AI research, and competitive programming.
 
-I love competitive programming and math competitions/olympiads, with a passion for problem solving, critical thinking, and novel creativity. My current goal for competitive programming is to qualify for the IOI, and my competitive math goal is to qualify for the CMO and USAMO.
+I love competitive programming and math competitions/olympiads, with a passion for problem solving, critical thinking, and novel creativity. My current goal for competitive programming is to qualify for the IOI, and my competitive math goal is to qualify for the USAMO.
 
 - You can check out my portfolio website <a href="https://dannywang.dev">here</a>.
 - <a href="https://dannywang.dev/dannywang_resume.pdf">View My Resume</a>
